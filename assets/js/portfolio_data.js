@@ -359,6 +359,38 @@ const portfolioData = {
     //     searchTerms: 'searchable keywords...'     // Space-separated keywords for search
     // }
     events: [
+        // n8n Pune x Women+ in Automation Workshop
+        {
+            id: 'n8n-pune-women-automation-workshop',
+            title: 'n8n Pune x Women+ in Automation Workshop',
+            status: 'past',
+            statusLabel: 'Past',
+            startDate: '2026-10-04T12:00:00+05:30',
+            endDate: '2026-10-04T15:00:00+05:30',
+            date: 'October 4, 2026, 12:00 PM – 3:00 PM IST',
+            location: 'Virtual Event',
+            organization: 'n8n Pune Community',
+            description: 'A virtual workshop for intrepid women who wanted to build, automate, and create. Hands-on labs that cover building n8n workflows and AI Agents for task automation. No prior experience required. Hosted by Mugdha Vairagade, Shemanti Pal, and Alka Aswal.',
+            icon: 'fas fa-sitemap',
+            learnMoreLink: 'https://www.linkedin.com/posts/mugdhav_n8n-virtual-workshop-ugcPost-7512473838446653440-ponT/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAD-ScYBeGEIIwA1VXFPoj__sofFCBEqfL8',
+            searchTerms: 'n8n Pune Women Automation Workshop virtual October 2026 AI Agents workflow automation no-code community WomenInTech hands-on labs recap'
+        },
+        // n8n Rapid-Fire Quiz
+        {
+            id: 'n8n-rapid-fire-quiz-sept-2026',
+            title: 'n8n Rapid-Fire Quiz',
+            status: 'past',
+            statusLabel: 'Past',
+            startDate: '2026-09-25T16:00:00+05:30',
+            endDate: '2026-09-27T16:00:59+05:30',
+            date: 'September 25 – 27, 2026',
+            location: 'Virtual Event',
+            organization: 'n8n Pune Community',
+            description: 'A virtual rapid-fire quiz on n8n and workflow automation, open to n8n enthusiasts worldwide. n8n merch and Cloud Pro subscription as prizes.',
+            icon: 'fas fa-bolt',
+            learnMoreLink: 'https://www.linkedin.com/posts/mugdhav_n8n-workflow-automation-share-7509506177018351616-xQZz/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAD-ScYBeGEIIwA1VXFPoj__sofFCBEqfL8',
+            searchTerms: 'n8n rapid-fire quiz virtual September 2026 workflow automation community quizmaster merch Cloud Pro prizes quiz.vmugdha.in'
+        },
         // Pune n8n Meetup - Do You n8n?
         {
             id: 'pune-n8n-meetup-do-you-n8n',
