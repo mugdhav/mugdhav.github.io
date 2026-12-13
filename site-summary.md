@@ -5,7 +5,7 @@ This is the portfolio website of Mugdha Vairagade, a Technical Writer, AI Develo
 
 ## Contact Information
 - **Name**: Mugdha Vairagade
-- **Email**: vmugdha.web@gmail.com
+- **Email**: contact@vmugdha.in
 - **Website**: https://www.vmugdha.in
 - **LinkedIn**: https://www.linkedin.com/in/mugdhav
 - **GitHub**: https://github.com/mugdhav
